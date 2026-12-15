@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>國中教育會考歷屆練習區｜線上作答、等級換算與錯題重練 — 國中數學互動學習網</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans leading-relaxed">
+
+  <!-- 頂部固定導覽列 -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm group-hover:bg-indigo-700 transition">∑</span>
+        <div>
+          <span class="font-extrabold text-slate-900 text-base sm:text-lg tracking-tight block leading-none">國中教育會考歷屆練習區</span>
+          <span class="text-[11px] text-slate-500 font-medium">會考等級換算 • 單元弱點診斷 • 個人錯題本自動重練</span>
+        </div>
+      </a>
+
+      <nav class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-semibold">
+        <a href="../../index.html" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">🏠 總首頁</a>
+        <a href="../index.html" class="px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition">📘 國中 20 單元講義</a>
+        <a href="../../high/index.html" class="px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 hover:bg-indigo-100 transition">📕 高中專區</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-8">
+
+    <!-- Hero 橫幅 -->
+    <section class="rounded-3xl bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white p-6 sm:p-10 shadow-xl space-y-4">
+      <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/30 text-amber-200 text-xs font-bold">
+        <span>📝 國中教育會考數學科（107～115 年共 9 屆 229 題）</span>
+        <span>•</span>
+        <span>A++ ～ C 等級預估 ＆ 自動錯題追蹤</span>
+      </div>
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+        歷屆會考線上練習與弱點診斷系統
+      </h1>
+      <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
+        支援依會考年份與單元篩選練習、即時檢視或模擬考交卷批改，結算時自動換算參考會考等級（A++～C）與各單元正確率，並將答錯題目自動收進你的專屬錯題本以便反覆重練！
+      </p>
+
+      <!-- 功能頁籤切換 -->
+      <div class="flex flex-wrap items-center gap-2.5 pt-2">
+        <button type="button" data-tab-btn="practice">📝 歷屆試題練習</button>
+        <button type="button" data-tab-btn="mistakes">
+          📓 我的錯題本（需加強 <span id="nav-mistake-count" class="px-1.5 py-0.5 rounded-full bg-rose-600 text-white text-[11px] font-black ml-1">0</span>）
+        </button>
+        <button type="button" data-tab-btn="history">📈 成績紀錄與匯出</button>
+      </div>
+    </section>
+
+    <!-- 動態應用程式容器 -->
+    <div id="app-content" class="space-y-6">
+      <div class="bg-white rounded-2xl p-8 text-center border border-slate-200 text-slate-500">
+        正在載入會考題庫與作答紀錄...
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="max-w-5xl mx-auto px-4 sm:px-6 py-8 text-center text-xs text-slate-400 border-t border-slate-200 mt-10">
+    國中數學互動學習網 • 國中教育會考歷屆練習區（等級門檻為參考對照，作答紀錄儲存於本機瀏覽器 localStorage）
+  </footer>
+
+  <script src="grading-config.js"></script>
+  <script src="exam-data.js"></script>
+  <script src="data-114.js"></script>
+  <script src="data-113.js"></script>
+  <script src="data-112.js"></script>
+  <script src="data-111.js"></script>
+  <script src="data-110.js"></script>
+  <script src="data-109.js"></script>
+  <script src="data-108.js"></script>
+  <script src="data-107.js"></script>
+  <script src="exam-app.js"></script>
+</body>
+</html>
